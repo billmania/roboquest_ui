@@ -17,7 +17,7 @@ import path from 'path'
 let __dirname = '/usr/src/ros2ws/install/roboquest_ui/share/roboquest_ui/dist'
 
 const RQ_PARAMS = {}
-RQ_PARAMS.VERSION = '37rc2'
+RQ_PARAMS.VERSION = '37'
 RQ_PARAMS.CONFIG_FORMAT_VERSION = '8'
 RQ_PARAMS.SERVER_STATIC_DIR = path.join(
   __dirname, '../public')
